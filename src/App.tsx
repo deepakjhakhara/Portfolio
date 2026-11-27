@@ -71,7 +71,7 @@ function Projects() {
 function Solving() {
   const metrics = [
     { value: '120+', label: 'DSA problems solved', note: 'Consistent problem-solving practice', icon: <Code2 /> },
-    { value: '4', label: 'Core projects', note: 'Built across different engineering domains', icon: <Globe /> },
+    { value: '3', label: 'Core projects', note: 'Built across different engineering domains', icon: <Globe /> },
     { value: '4', label: 'Database technologies', note: 'MySQL · PostgreSQL · MongoDB · Redis', icon: <Database /> },
   ]
   const areas = ['Frontend engineering', 'Backend & APIs', 'Database systems', 'AI / Machine Learning', 'Blockchain & Web3']

@@ -77,17 +77,4 @@ export const projects = [
     liveLabel: '',
     repoUrl: '',
   },
-  {
-    name: 'Previous Portfolio',
-    tag: 'Personal website',
-    desc: 'My earlier responsive portfolio, built with React and Tailwind CSS and deployed on Vercel. This version is its successor.',
-    details: 'Included project showcases, a contact form with email integration and a downloadable résumé.',
-    stack: ['React', 'Tailwind CSS', 'Vercel'],
-    hue: 'from-lime/30 to-emerald-300/10',
-    icon: 'site',
-    status: 'ARCHIVE',
-    liveUrl: 'https://portfolio-mu-lemon-16.vercel.app/',
-    liveLabel: 'View previous portfolio',
-    repoUrl: '',
-  },
 ]
